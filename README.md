@@ -1,5 +1,7 @@
 # ALIBI ZERO
 
+![Project illustration](docs/media/banner.svg)
+
 **A terminal detective game. Four suspects. One impossible journey.**
 
 Python · Randomized logic puzzles · pytest
